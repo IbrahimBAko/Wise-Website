@@ -1,0 +1,19 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /order/
+Disallow: /api/
+Disallow: /thank-you/
+Disallow: /_next/
+Disallow: /test-email/
+Disallow: /email-test/
+
+# Allow general pages
+Allow: /
+Allow: /products/
+Allow: /about/
+Allow: /contact/
+
+# Prevent caching of sensitive content
+Crawl-delay: 86400
+
+Sitemap: https://yourdomain.com/sitemap.xml
